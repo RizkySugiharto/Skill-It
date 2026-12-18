@@ -1,0 +1,12 @@
+---
+description: Core project architecture, design system, and engineering rules for Skill-It
+globs:
+alwaysApply: true
+---
+
+Follow all rules and conventions in `AGENTS.md` (single source of truth), `DESIGN.md` (visual system), and `PRODUCT.md` (product scope).
+
+- **Stack**: React 19, TypeScript, Vite 8, Tailwind CSS v4, JSZip, js-yaml, react-markdown, Lucide React.
+- **Architecture**: 100% client-side; GitHub API calls go directly to `api.github.com` with optional PAT stored only in `localStorage`.
+- **UI/Styling**: Use CSS custom properties from `src/index.css` for light/dark themes, 1px hairline borders, `IBM Plex Sans` + `IBM Plex Mono`, and WCAG AA contrast.
+- **Verification**: Always run `npm run build` (`tsc -b && vite build`) after edits.

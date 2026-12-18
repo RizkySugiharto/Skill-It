@@ -1,0 +1,8 @@
+# Windsurf Rules
+
+Always read and follow `AGENTS.md` as the canonical project guide, along with `DESIGN.md` for UI work and `PRODUCT.md` for product behavior.
+
+- Stack: React 19 + TypeScript + Vite 8 + Tailwind CSS v4.
+- 100% client-side app: never add backend proxies or transmit GitHub PATs anywhere other than `api.github.com`.
+- Preserve light/dark theme CSS variables, 1px hairline grid aesthetic, and WCAG AA accessibility.
+- Verify all code changes with `npm run build`.
